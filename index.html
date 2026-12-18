@@ -514,7 +514,7 @@ function rdias(){
           <select onchange="setRot(${d.id},this.value)">${ROT.map(r=>`<option value="${r.id}"${r.id===d.rot?' selected':''}>${r.nome}</option>`).join('')}</select>
         </div>
         <div class="campo"><label>Hospedagem</label>
-          <select onchange="setHosp(${d.id},this.value)">${HOSP.map(h=>`<option value="${h.id}"${h.id===d.hosp?' selected':''}>${h.nome} — ${h.local}</option>`).join('')}</select>
+          <select onchange="setHosp(${d.id},this.value)">${HOSP.map(h=>`<option value="${h.id}"${h.id===d.hosp?' selected':''}>${h.nome}${h.local?' — '+h.local:''}</option>`).join('')}</select>
         </div>
         <div class="campo"><label>Quartos</label>
           ${d.qts.map((q,qi)=>`<div class="q-row">
