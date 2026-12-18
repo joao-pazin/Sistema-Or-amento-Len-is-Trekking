@@ -60,12 +60,5 @@ const HOSP = [
   {id:18,nomeEn:"UVVA Winery",nome:"Hotel de Lençóis",local:"Lençóis",s:490,c:600,t:750,g:0},
   {id:19,nomeEn:"Lapa Doce, Vale das Piscinas & Camelo Lookout",nome:"Refúgio na Serra",local:"Mucugê",s:1580,c:1580,t:0,g:0},
   {id:20,nomeEn:"Horseback Riding",nome:"— Sem hospedagem —",local:"",s:0,c:0,t:0,g:0},
-  {id:21,nomeEn:"Igatu Inn",nome:"Pousada Pedras de Igatu",local:"Igatu",s:352,c:437,t:592,g:0},
-  {id:22,nomeEn:"Igatu and Blue Pool",nome:"Pousada Pedras de Igatu",local:"Igatu",s:352,c:437,t:592,g:0},
-  {id:23,nomeEn:"Transfer Lençóis Airport - City",nome:"— Sem hospedagem —",local:"",s:0,c:0,t:0,g:0},
-  {id:24,nomeEn:"Mosquito Waterfall and Pai Inácio Hill",nome:"— Sem hospedagem —",local:"",s:0,c:0,t:0,g:0},
-  {id:25,nomeEn:"Poço do Diabo and Valley of the Natural Pools",nome:"— Sem hospedagem —",local:"",s:0,c:0,t:0,g:0},
-  {id:26,nomeEn:"Lapa Doce Cave and Camel Viewpoint",nome:"— Sem hospedagem —",local:"",s:0,c:0,t:0,g:0},
-  {id:27,nomeEn:"Ribeirão do Meio",nome:"— Sem hospedagem —",local:"",s:0,c:0,t:0,g:0},
-  {id:28,nomeEn:"Transfer Praia do Forte <> Lençóis",nome:"— Sem hospedagem —",local:"",s:0,c:0,t:0,g:0}
+  {id:21,nomeEn:"Igatu Inn",nome:"Pousada Pedras de Igatu",local:"Igatu",s:352,c:437,t:592,g:0}
 ];
